@@ -11,7 +11,7 @@ Our framework provides both the **optimized racing line and its corresponding sp
 
 [Read the report (PDF)](paper/Math303_Final_Report.pdf).
 
-![At 25 m endpoints, the optimized Bézier curve cuts inside the circular reference between the track boundaries.](results/primary/entry_radius_25/racing_line_trajectories.png)
+![Three racing lines on a 30° banked cycling track with shared entry and exit points.](results/fixed_25m/banked_turn.png)
 
 ## Results
 
