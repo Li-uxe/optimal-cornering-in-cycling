@@ -3,7 +3,13 @@
 MATH 303 · Group 9 · December 2026  
 Jincheng Li, Allen (Yuhao) Gao, Jamal Sana, and Shanglin Zhuang
 
-Which line takes the least time through a banked semicircular turn? We compare an exact circular arc with a cubic Bézier curve optimized for the same entry and exit positions. At an endpoint radius of 20 m, the circle finishes in 4.355 s, just ahead of the Bézier curve at 4.369 s. At 25 m, the optimized curve cuts inward, travels a shorter distance at a higher average speed, and reduces travel time by 20.29%. In addition to identifying the best racing line, our model determines the speed profile along that line, indicating how fast the cyclist should ride over different parts of the turn to minimize travel time. [Read the report (PDF)](paper/Optimal_Cornering_in_Cycling.pdf).
+Which racing line takes the least time through a banked semicircular turn, and how fast should a cyclist ride along it?
+
+We compare circular and optimized cubic Bézier trajectories under geometric and physical constraints. At an endpoint radius of 20 m, the circle finishes in 4.355 s, slightly ahead of the Bézier curve at 4.369 s. At 25 m, the optimized Bézier trajectory achieves the shortest travel time among all four trajectories tested at the same endpoint positions, reducing travel time from **4.869 s to 3.881 s (20.29% reduction)**.
+
+Our framework provides both the **optimized racing line and its corresponding speed profile**, determining where a cyclist should ride and how fast they should travel at each position to minimize cornering time under the model assumptions.
+
+[Read the report (PDF)](paper/Math303_Final_Report.pdf).
 
 ![At 25 m endpoints, the optimized Bézier curve cuts inside the circular reference between the track boundaries.](results/primary/entry_radius_25/racing_line_trajectories.png)
 
